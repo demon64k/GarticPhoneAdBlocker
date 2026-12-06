@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🍪 GarticPhone AdBlocker Ultra</h1>
+  <h1>🍪 GarticPhone AdBlocker</h1>
   <p><strong>Полная и бескомпромиссная блокировка рекламы на GarticPhone и его региональных версиях.</strong></p>
   
   <!-- Бейджи -->
